@@ -1,6 +1,9 @@
 # env
 .env
 
+# local docker compose overrides
+docker-compose.override.yml
+
 # python
 __pycache__/
 *.pyc
