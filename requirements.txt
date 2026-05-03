@@ -10,3 +10,4 @@ rich>=13.0.0
 chromadb>=0.5.0
 gunicorn>=22.0.0
 openai>=1.30.0
+python-multipart>=0.0.9
